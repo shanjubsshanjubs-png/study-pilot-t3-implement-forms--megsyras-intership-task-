@@ -61,4 +61,3 @@ B.S.shanju
 
 ## AI assistance
 
-This project was built with AI assistance (Claude by Anthropic), as permitted by the internship guidelines. I ran, tested and customised the code myself.
