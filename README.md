@@ -57,8 +57,7 @@ Add your screenshots to a `screenshots/` folder (Home, Tasks list, new task form
 - T6: AI feature, testing and release build
 
 ## Author
-
-Add your name and college here.
+B.S.shanju
 
 ## AI assistance
 
